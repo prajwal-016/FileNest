@@ -1,0 +1,39 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+logs/
+
+# Maven build outputs
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDEs and Editors
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.iws
+.vscode/
+.DS_Store
+
+# User Uploaded Data (CRITICAL - DO NOT COMMIT UPLOADED FILES)
+uploads/
